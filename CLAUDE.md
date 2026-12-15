@@ -22,15 +22,15 @@ bundle exec jekyll build  # one-off build into _site/
 
 ### Content lives in data files and collections, not in pages
 
-The top-level pages (`index2.html`, `publications.html`, `blog.html`, `showcase.html`) are thin Liquid templates that render data from two places:
+The top-level pages (`index2.html`, `publications.html`, `blog.html`) are thin Liquid templates that render data from two places:
 
 - `_data/profile.yml`: name, positions, contact links, bio (raw HTML), education, experience, awards.
 - `_data/display.yml`: toggles for homepage sections, number of news items, footer text.
 - `_data/navigation.yml`: navbar entries. An entry's `name` must equal the page's `navbar_title` front matter or the active-page highlight breaks.
 - `_data/authors.yml`: author registry used by publications (see below).
-- Collections declared in `_config.yml`: `publications`, `news`, `showcase`, `posts`.
+- Collections declared in `_config.yml`: `publications`, `news`, `posts`.
 
-Only `posts` produce their own pages. Publications, news, and showcase items are never output individually; they exist only as entries rendered inside the listing pages. Subdirectories inside a collection (`_publications/2023/`, `_showcase/cats/`) are for organisation only.
+Only `posts` produce their own pages. Publications and news items are never output individually; they exist only as entries rendered inside the listing pages. Subdirectories inside a collection (`_publications/2026/`) are for organisation only.
 
 ### Collection front matter
 
@@ -45,8 +45,6 @@ Only `posts` produce their own pages. Publications, news, and showcase items are
 - `authors` is a list of keys into `_data/authors.yml`. A trailing `*` marks equal contribution, `#` corresponding author, `*#` both; the suffix is stripped before the lookup. A registry entry can set `url`, `bold` (used for the site owner), and `name` (display name, for telling apart two people with the same name via distinct keys). Authors missing from the registry render as plain text.
 
 **News** (`_news/*.md`): `title` (HTML allowed) and `date` only; body unused.
-
-**Showcase** (`_showcase/**/*.md`): body is raw HTML/Liquid placed in a Masonry grid. `show: true` is required for the card to appear. `width` is 1 to 12 Bootstrap columns. `group` sets the section heading. `class` replaces the default card wrapper classes. Cards sort by `date` descending, and groups appear in the order of their newest card.
 
 **Posts** (`_posts/YYYY-MM-DD-slug.md`): need `layout: blog_post`; `tags` is optional. The table of contents is built in the browser from `h1` to `h3` by `assets/js/blog.js`.
 
