@@ -36,8 +36,8 @@
 
                 <div class="row small">
                     <div class="col text-center">
-                        <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
-                            {{ site.data.profile.email | replace: "@", "(at)" }}
+                        <a href="mailto:{{ site.data.profile.email | encode_email }}">
+                            <i class="fas fa-at"></i> Email
                         </a>
                     </div>
                 </div>

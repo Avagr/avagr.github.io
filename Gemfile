@@ -31,3 +31,7 @@ gem "wdm", "~> 0.2" if Gem.win_platform?
 
 gem "webrick", "~> 1.7"
 gem "kramdown-parser-gfm"
+
+# Not default gems since Ruby 3.4. safe_yaml and liquid require them without declaring them.
+gem "base64"
+gem "bigdecimal"

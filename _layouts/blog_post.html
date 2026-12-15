@@ -24,6 +24,12 @@
 
     <main class="flex-grow-1 flex-shrink-0">
         <div class="blog-layout-wrapper">
+            <div class="blog-toc-sidebar">
+                <nav id="blog-toc" class="blog-toc-nav">
+                    <div class="blog-toc-title">Table of Contents</div>
+                    <ul class="blog-toc-list"></ul>
+                </nav>
+            </div>
             <div class="blog-main">
                 <article class="bg-white shadow-sm rounded-xl p-4 mb-4">
                     <header class="mb-4">
@@ -45,12 +51,6 @@
                         {{ content }}
                     </div>
                 </article>
-            </div>
-            <div class="blog-toc-sidebar">
-                <nav id="blog-toc" class="blog-toc-nav">
-                    <div class="blog-toc-title">Table of Contents</div>
-                    <ul class="blog-toc-list"></ul>
-                </nav>
             </div>
         </div>
     </main>

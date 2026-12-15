@@ -10,6 +10,11 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 700;
 }
 
+/* Bootstrap uses "bolder", which is only 400 inside text set at 300 */
+b, strong {
+    font-weight: 700;
+}
+
 .card {
     border-radius: 0.8rem!important;
 }
@@ -39,7 +44,7 @@ h1, h2, h3, h4, h5, h6,
 
 .text-profile-bio {
     /* font-family: "Raleway"; */
-    font-weight: 400;
+    font-weight: 300;
 }
 
 .navbar {
@@ -86,10 +91,6 @@ div.lazy {
 
 .badge-publication {
     font-size: 100%;
-}
-
-.email-text {
-    font-family: Source Code Pro, monospace;
 }
 
 .carousel button {

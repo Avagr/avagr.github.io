@@ -36,6 +36,7 @@
 
 .blog-content p {
     margin-bottom: 1rem;
+    font-weight: 300;
 }
 
 .blog-content ul,
@@ -46,6 +47,7 @@
 
 .blog-content li {
     margin-bottom: 0.5rem;
+    font-weight: 300;
 }
 
 .blog-content blockquote {
@@ -205,8 +207,8 @@ h1, h2, h3, h4, h5, h6,
     top: 6rem;
     max-height: calc(100vh - 8rem);
     overflow-y: auto;
-    padding-left: 0.75rem;
-    border-left: 2px solid #f0f0f0;
+    padding-right: 0.75rem;
+    border-right: 2px solid #f0f0f0;
 }
 
 .blog-toc-title {
@@ -263,4 +265,42 @@ h1, h2, h3, h4, h5, h6,
 
 .blog-toc-nav {
     scrollbar-width: none;
+}
+
+/* Compact tables for benchmark results */
+.blog-content table.results-table {
+    font-size: 0.8rem;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.blog-content table.results-table th,
+.blog-content table.results-table td {
+    padding: 0.3rem 0.4rem;
+}
+
+.blog-content table.results-table th:first-child,
+.blog-content table.results-table td:first-child {
+    text-align: left;
+}
+
+/* Side-by-side caption comparisons, with highlights for what the other caption lacks */
+.blog-content .caption-example img {
+    display: block;
+    width: auto;
+    max-height: 22rem;
+    margin: 0 auto 1rem;
+}
+
+/* Bootstrap pads <mark> on all sides, which detaches the highlight from the punctuation after it */
+.blog-content .caption-example mark {
+    padding: 0.1em 0;
+}
+
+.blog-content .mark-blue {
+    background-color: rgba(100, 143, 255, 0.3);
+}
+
+.blog-content .mark-pink {
+    background-color: rgba(220, 38, 127, 0.21);
 }
