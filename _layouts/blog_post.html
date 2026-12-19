@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>{{ page.title }} - {{ site.data.profile.navbar_name }}</title>
+    <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
@@ -45,6 +46,24 @@
                                 </span>
                             {% endif %}
                         </div>
+                        {% if page.links %}
+                        <div>
+                            {% for link in page.links %}
+                            {% assign link_url = link[1].url | default: link[1] %}
+                            {% assign link_target = link[1].target | default: "_blank" %}
+                            <a class="btn blog-post-link mr-2 mb-2" target="{{ link_target }}" href="{{ link_url }}">
+                                {% if link_url contains "arxiv.org" %}
+                                <i class="ai ai-arxiv ai-lg"></i>
+                                {% elsif link_url contains "github.com" %}
+                                <i class="fab fa-github"></i>
+                                {% elsif link_url contains "huggingface.co" %}
+                                🤗
+                                {% endif %}
+                                {{ link[0] }}
+                            </a>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
                     </header>
 
                     <div class="blog-content">

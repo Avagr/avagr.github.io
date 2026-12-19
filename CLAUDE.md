@@ -46,7 +46,7 @@ Only `posts` produce their own pages. Publications and news items are never outp
 
 **News** (`_news/*.md`): `title` (HTML allowed) and `date` only; body unused.
 
-**Posts** (`_posts/YYYY-MM-DD-slug.md`): need `layout: blog_post`; `tags` is optional. The table of contents is built in the browser from `h1` to `h3` by `assets/js/blog.js`.
+**Posts** (`_posts/YYYY-MM-DD-slug.md`): need `layout: blog_post`; `tags` is optional. `links` is optional and takes the same map as publications; it renders as a row of buttons under the date, with an icon picked from the URL for `arxiv.org`, `github.com` and `huggingface.co`. The table of contents is built in the browser from `h1` to `h3` by `assets/js/blog.js`.
 
 ### Layouts
 

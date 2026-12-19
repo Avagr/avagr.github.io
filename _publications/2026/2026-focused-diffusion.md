@@ -12,4 +12,6 @@ authors:
   - Hilde Kühne
 links:
   Blog: /focused-diffusion/
+  arXiv: https://arxiv.org/abs/2612.27166
+  
 ---

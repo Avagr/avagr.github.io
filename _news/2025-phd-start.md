@@ -1,4 +1,4 @@
 ---
-title: I started my Ph.D. at the CVML group!
+title: I started my PhD at the CVML group!
 date: 2025-09-01
 ---

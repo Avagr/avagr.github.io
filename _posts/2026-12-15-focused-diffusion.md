@@ -6,6 +6,10 @@ permalink: /focused-diffusion/
 tags:
   - Vision-Language Models
   - Discrete Diffusion
+links:
+  arXiv: https://arxiv.org/abs/2612.27166
+  Code: https://github.com/
+  Models: https://huggingface.co/
 excerpt: >-
   We propose Focused Diffusion (FoDi), an approach that shifts the masking during the training of
   discrete diffusion vision-language models towards multimodally important tokens. Models converted
@@ -16,6 +20,8 @@ excerpt: >-
 
 <p class="lead mb-1">Alexander Agroskin, <a href="https://hildekuehne.github.io/about.html">Hilde Kühne</a></p>
 <p class="text-muted">University of Tübingen, Tübingen AI Center</p>
+
+## Abstract
 
 We propose **Fo**cused **Di**ffusion (FoDi), an approach to training discrete diffusion vision-language models (VLMs) that shifts the masking during training towards multimodally important tokens.
 Using the priors of autoregressive multimodal models, we score every token in the training corpus and increase the masking probability for those with higher scores.

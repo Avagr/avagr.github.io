@@ -304,3 +304,12 @@ h1, h2, h3, h4, h5, h6,
 .blog-content .mark-pink {
     background-color: rgba(220, 38, 127, 0.21);
 }
+
+/* Link buttons in the post header, in the orange of the post figures */
+.blog-post-link {
+    background-color: rgba(254, 97, 0, 0.3);
+}
+
+.blog-post-link:hover {
+    background-color: rgba(254, 97, 0, 0.5);
+}

@@ -3,7 +3,7 @@ secondary_name: ""
 navbar_name: "Alexander Agroskin"
 
 positions:
-- name: Ph.D. Student
+- name: PhD Student
 - name: CVML Group, University of Tübingen
   logo: /assets/images/badges/tubingen.webp  # Logo is optional
 
@@ -19,7 +19,7 @@ github: Avagr
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  I'm a second-year Ph.D. student at the University of Tübingen in the 
+  I'm a second-year PhD student at the University of Tübingen in the 
   <b><a href='https://cvml.tuebingen.ai/'>Computer Vision and Multimodal Learning Group (CVML)</a></b>
   under the supervision of <b><a href='https://hildekuehne.github.io/index.html'>Prof. Hilde Kühne</a></b>.
   Prior to that, I received my M.Sc. in Mathematics and Computer Science from the Weizmann Institute of Science,
@@ -39,7 +39,7 @@ education:
   logo: /assets/images/badges/tubingen.webp
   position: >- 
     Computer Vision and Multimodal Learning Group (CVML) <br/>
-    Ph.D. Student under the supervision of Prof. Hilde Kühne
+    PhD Student under the supervision of Prof. Hilde Kühne
   date: Sep. 2025 - present
 - name: Weizmann Institute of Science
   logo: /assets/images/badges/wis_logo.png
