@@ -8,8 +8,8 @@ tags:
   - Discrete Diffusion
 links:
   arXiv: https://arxiv.org/abs/2612.27166
-  Code: https://github.com/
-  Models: https://huggingface.co/
+  Code: https://github.com/Avagr/FoDi
+  Models: https://huggingface.co/collections/Avagr/fodi
 excerpt: >-
   We propose Focused Diffusion (FoDi), an approach that shifts the masking during the training of
   discrete diffusion vision-language models towards multimodally important tokens. Models converted
@@ -369,6 +369,21 @@ As shown in Table 4, FoDi meaningfully affects neither local nor global AR-ness.
     </table>
   </div>
 </details>
+
+## Citation
+Please cite us as following:
+
+```
+@misc{agroskin2026focuseddiffusionimprovingdiffusion,
+      title={Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking}, 
+      author={Alexander Agroskin and Hilde Kühne},
+      year={2026},
+      eprint={2612.27166},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.27166}, 
+}
+```
 
 ## Acknowledgments
 

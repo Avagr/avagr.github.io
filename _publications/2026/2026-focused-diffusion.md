@@ -13,5 +13,6 @@ authors:
 links:
   Blog: /focused-diffusion/
   arXiv: https://arxiv.org/abs/2612.27166
-  
+  Code: https://github.com/Avagr/FoDi
+  Models: https://huggingface.co/collections/Avagr/fodi
 ---
